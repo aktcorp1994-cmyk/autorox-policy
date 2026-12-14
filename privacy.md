@@ -50,9 +50,9 @@ You have the right to:
 - **Object** to processing for direct marketing.  
 
 To exercise any of these rights, contact us at:  
-**Email:** privacy@automativekare.com  
-**Phone:** +966‑XXX‑XXXX  
-**Address:** Automotive Kare Workshop, [Street Address], Riyadh, Saudi Arabia.
+**Email:** [Insert Email Address]  
+**Phone:** [Insert Phone Number]  
+**Address:** Automotive Kare Workshop, [Insert Street Address], Riyadh, Saudi Arabia.
 
 ## 8. Cookies and Tracking Technologies  
 We use cookies and similar technologies to improve user experience, analyze traffic, and deliver relevant advertisements (when you have consented). You may manage cookie preferences through your browser settings. For more details, see our Cookie Notice.
@@ -65,8 +65,8 @@ If we transfer your data outside the Kingdom of Saudi Arabia, we ensure that the
 
 ## 11. Contact Us  
 For any questions, concerns, or requests regarding this Privacy Policy, please contact:  
-**Email:** privacy@automativekare.com  
-**Phone:** +966‑XXX‑XXXX  
-**Mailing Address:** Automotive Kare Workshop, [Street Address], Riyadh, Saudi Arabia.
+**Email:** [Insert Email Address]  
+**Phone:** [Insert Phone Number]  
+**Mailing Address:** Automotive Kare Workshop, [Insert Street Address], Riyadh, Saudi Arabia.
 
 **Last Updated:** 13 December 2026
