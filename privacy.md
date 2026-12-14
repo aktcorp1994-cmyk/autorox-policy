@@ -63,7 +63,21 @@ Our Services are not directed to children under 13. We do not knowingly collect 
 ## 10. International Transfers  
 If we transfer your data outside the Kingdom of Saudi Arabia, we ensure that the recipient provides at least an equivalent level of protection as required by the PDPL (e.g., standard contractual clauses).
 
-## 11. Contact Us  
+## 11. Consequences of Not Providing Data  
+Provision of personal data is generally voluntary. However, if you choose not to provide certain data that is necessary to deliver our Services (e.g., your name, contact details, or vehicle information), we may be unable to schedule appointments, perform services, issue invoices, or process payments. Refusal to provide data required for legal or regulatory compliance (e.g., tax or traffic regulations) may also prevent us from serving you. Data collected on the basis of consent (e.g., for marketing) is entirely optional, and choosing not to provide it will not affect your access to our core Services.
+
+## 12. Marketing and Consent Management  
+Marketing communications (e.g., promotional SMS, emails, or app notifications) are sent only where you have given your explicit consent, collected at the point of registration or service booking through a clear opt-in. You may withdraw your consent or opt out of marketing communications at any time by:  
+- Using the "unsubscribe" link in our emails or the opt-out instructions in our SMS messages;  
+- Adjusting your notification preferences within the Autorox app; or  
+- Contacting us using the details provided in the "Contact Us" section below.  
+
+Withdrawing consent will not affect the lawfulness of processing carried out before your withdrawal, and will not limit your access to our core Services.
+
+## 13. Complaints to SDAIA  
+If you believe that your personal data has been processed in violation of the Saudi Personal Data Protection Law (PDPL), you have the right to file a complaint with the Saudi Data and Artificial Intelligence Authority (SDAIA). Complaints can be submitted through SDAIA's official channels, including the National Data Governance Platform (https://ndmo.gov.sa) or SDAIA's main website (https://sdaia.gov.sa). We encourage you to contact us first so we can address your concern promptly; however, you are free to escalate directly to SDAIA at any time.
+
+## 14. Contact Us  
 For any questions, concerns, or requests regarding this Privacy Policy, please contact:  
 **Email:** [Insert Email Address]  
 **Phone:** [Insert Phone Number]  
